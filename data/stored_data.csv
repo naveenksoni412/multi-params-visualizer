@@ -1,0 +1,892 @@
+Date,Value,Parameter
+01/08/2023,90.4,ALT
+01/08/2023,124.4,AST
+01/08/2023,9.5,Calcium
+01/08/2023,0.2,Creatinine
+01/08/2023,86.7,Glucose Random
+01/08/2023,9.7,Hgb
+01/08/2023,55.3,"Lymphocytes, Absolute"
+01/08/2023,16.7,MCH
+01/08/2023,30.5,MCHC
+01/08/2023,54.8,MCV
+01/08/2023,400.0,Platelet
+01/08/2023,5.8,RBC
+01/08/2023,19.4,RDW
+01/08/2023,140.0,Sodium
+01/08/2023,9.6,T4
+01/08/2023,2.9,"TSH, High Sensitivity"
+01/08/2023,6.8,Total Protein
+01/08/2023,18.0,"Vit D, 25-Hydroxy"
+05/12/2023,9.1,Hgb
+05/12/2023,35.4,"Lymphocytes, Absolute"
+05/12/2023,16.7,MCH
+05/12/2023,29.0,MCHC
+05/12/2023,57.4,MCV
+05/12/2023,428.0,Platelet
+05/12/2023,5.4,RBC
+05/12/2023,21.0,RDW
+05/12/2023,18180.0,Total CK
+03/31/2024,476.0,ALT
+03/31/2024,362.0,AST
+03/31/2024,94.0,Alkaline Phosphatase
+03/31/2024,9.6,Calcium
+03/31/2024,0.17,Creatinine
+03/31/2024,10.4,Hgb
+03/31/2024,45.0,Iron
+03/31/2024,55.0,"Lymphocytes, Absolute"
+03/31/2024,17.1,MCH
+03/31/2024,31.0,MCHC
+03/31/2024,55.2,MCV
+03/31/2024,591.0,Platelet
+03/31/2024,6.0,RBC
+03/31/2024,18.0,RDW
+03/31/2024,136.0,Sodium
+03/31/2024,12.8,T4
+03/31/2024,3.8,"TSH, High Sensitivity"
+03/31/2024,17177.0,Total CK
+03/31/2024,6.2,Total Protein
+03/31/2024,53.0,"Vit D, 25-Hydroxy"
+08/31/2024,389.0,ALT
+08/31/2024,276.0,AST
+08/31/2024,91.0,Alkaline Phosphatase
+08/31/2024,9.6,Calcium
+08/31/2024,0.46,Creatinine
+08/31/2024,9.9,Hgb
+08/31/2024,56.0,Iron
+08/31/2024,41.0,"Lymphocytes, Absolute"
+08/31/2024,17.2,MCH
+08/31/2024,31.0,MCHC
+08/31/2024,56.4,MCV
+08/31/2024,535.0,Platelet
+08/31/2024,5.7,RBC
+08/31/2024,48.0,RDW
+08/31/2024,139.0,Sodium
+08/31/2024,10.8,T4
+08/31/2024,3.2,"TSH, High Sensitivity"
+08/31/2024,15939.0,Total CK
+08/31/2024,6.4,Total Protein
+08/31/2024,86.0,"Vit D, 25-Hydroxy"
+01/08/2025,452.0,ALT
+01/08/2025,5.2,ANC
+01/08/2025,431.0,AST
+01/08/2025,4.7,Albumin
+01/08/2025,95.0,Alkaline Phosphatase
+01/08/2025,10.0,Anion Gap
+01/08/2025,0.3,Auto IG%
+01/08/2025,6.0,"BUN, Bld"
+01/08/2025,0.3,Basophils
+01/08/2025,0.03,"Basophils, Absolute"
+01/08/2025,108.3,C3 Complement
+01/08/2025,21.7,C4 Complement
+01/08/2025,22.0,CO2
+01/08/2025,9.6,Calcium
+01/08/2025,1.21,"Calcium, Ion"
+01/08/2025,106.0,Chloride
+01/08/2025,0.17,Creatinine
+01/08/2025,0.78,Cystatin C
+01/08/2025,2.8,Eosinophils
+01/08/2025,0.29,"Eosinophils, Absolute"
+01/08/2025,10.0,GGT
+01/08/2025,86.0,Glucose Random
+01/08/2025,33.3,Hematocrit
+01/08/2025,5.5,Hemoglobin A1C
+01/08/2025,10.3,Hgb
+01/08/2025,2.7,High-Sensitivity Troponin I
+01/08/2025,0.9,INR
+01/08/2025,41.7,Lymphocytes
+01/08/2025,4.25,"Lymphocytes, Absolute"
+01/08/2025,17.1,MCH
+01/08/2025,30.9,MCHC
+01/08/2025,55.2,MCV
+01/08/2025,8.8,MPV
+01/08/2025,2.0,Magnesium
+01/08/2025,3.9,Monocytes
+01/08/2025,0.4,"Monocytes, Absolute"
+01/08/2025,51.0,Neutrophils
+01/08/2025,26.7,PTT
+01/08/2025,5.1,Phosphorus
+01/08/2025,460.0,Platelet
+01/08/2025,4.1,Potassium
+01/08/2025,13.0,Protime
+01/08/2025,6.03,RBC
+01/08/2025,17.3,RDW
+01/08/2025,1.0,Schistocytes
+01/08/2025,138.0,Sodium
+01/08/2025,9.9,T4
+01/08/2025,3.3837,"TSH, High Sensitivity"
+01/08/2025,0.4,Total Bilirubin
+01/08/2025,29692.0,Total CK
+01/08/2025,7.5,Total Protein
+01/08/2025,23.8,"Vit D, 25-Hydroxy"
+01/08/2025,10.2,WBC
+01/29/2025,3.23,ANC
+01/29/2025,3.22,ANC
+01/29/2025,0.2,Auto IG%
+01/29/2025,0.7,Basophils
+01/29/2025,0.06,"Basophils, Absolute"
+01/29/2025,4.2,Eosinophils
+01/29/2025,0.35,"Eosinophils, Absolute"
+01/29/2025,19.2,Ferritin
+01/29/2025,31.4,Hematocrit
+01/29/2025,9.7,Hgb
+01/29/2025,2.0,Hypochromia
+01/29/2025,59.0,Iron
+01/29/2025,50.4,Lymphocytes
+01/29/2025,4.23,"Lymphocytes, Absolute"
+01/29/2025,17.1,MCH
+01/29/2025,30.9,MCHC
+01/29/2025,55.3,MCV
+01/29/2025,8.5,MPV
+01/29/2025,1.0,Microcytes
+01/29/2025,6.2,Monocytes
+01/29/2025,0.52,"Monocytes, Absolute"
+01/29/2025,38.3,Neutrophils
+01/29/2025,606.0,Platelet
+01/29/2025,5.68,RBC
+01/29/2025,18.1,RDW
+01/29/2025,1.3,Reticulocytes
+01/29/2025,307.0,TIBC
+01/29/2025,1.0,Target Cells
+01/29/2025,248.0,Unsaturated Iron Binding Capacity
+01/29/2025,8.4,WBC
+01/30/2025,94.4,Hgb A %
+01/30/2025,5.3,Hgb A2 %
+01/30/2025,0.5,Hgb F %
+02/28/2025,366.0,ALT
+02/28/2025,6.94,ANC
+02/28/2025,203.0,AST
+02/28/2025,0.7,Auto IG%
+02/28/2025,6.0,"BUN, Bld"
+02/28/2025,0.6,Basophils
+02/28/2025,0.06,"Basophils, Absolute"
+02/28/2025,0.1,"Bilirubin, Direct"
+02/28/2025,97.7,C3 Complement
+02/28/2025,20.9,C4 Complement
+02/28/2025,0.16,Creatinine
+02/28/2025,1.2,Eosinophils
+02/28/2025,0.12,"Eosinophils, Absolute"
+02/28/2025,12.0,GGT
+02/28/2025,33.2,Hematocrit
+02/28/2025,10.2,Hgb
+02/28/2025,2.7,High-Sensitivity Troponin I
+02/28/2025,0.9,INR
+02/28/2025,18.7,Lymphocytes
+02/28/2025,1.89,"Lymphocytes, Absolute"
+02/28/2025,17.1,MCH
+02/28/2025,30.7,MCHC
+02/28/2025,55.8,MCV
+02/28/2025,8.8,MPV
+02/28/2025,10.1,Monocytes
+02/28/2025,1.02,"Monocytes, Absolute"
+02/28/2025,68.7,Neutrophils
+02/28/2025,1.0,Ovalocytes
+02/28/2025,25.5,PTT
+02/28/2025,499.0,Platelet
+02/28/2025,1.0,Polychromasia
+02/28/2025,12.9,Protime
+02/28/2025,5.95,RBC
+02/28/2025,17.5,RDW
+02/28/2025,1.0,Schistocytes
+02/28/2025,0.3,Total Bilirubin
+02/28/2025,9323.0,Total CK
+02/28/2025,10.1,WBC
+03/01/2025,357.0,ALT
+03/01/2025,235.0,AST
+03/01/2025,4.2,Albumin
+03/01/2025,72.0,Alkaline Phosphatase
+03/01/2025,10.0,Anion Gap
+03/01/2025,6.0,"BUN, Bld"
+03/01/2025,21.0,CO2
+03/01/2025,9.2,Calcium
+03/01/2025,104.0,Chloride
+03/01/2025,0.1,Creatinine
+03/01/2025,91.0,Glucose Random
+03/01/2025,31.2,Hematocrit
+03/01/2025,9.7,Hgb
+03/01/2025,2.7,High-Sensitivity Troponin I
+03/01/2025,9.0,Lipase
+03/01/2025,17.2,MCH
+03/01/2025,31.1,MCHC
+03/01/2025,55.2,MCV
+03/01/2025,8.7,MPV
+03/01/2025,2.1,Magnesium
+03/01/2025,4.3,Phosphorus
+03/01/2025,421.0,Platelet
+03/01/2025,4.7,Potassium
+03/01/2025,5.65,RBC
+03/01/2025,17.6,RDW
+03/01/2025,135.0,Sodium
+03/01/2025,0.3,Total Bilirubin
+03/01/2025,7.3,Total Protein
+03/01/2025,8.0,WBC
+03/02/2025,15.5,BNP
+03/02/2025,0.0,Bands
+03/02/2025,0.9,Basophils
+03/02/2025,0.07,"Basophils, Absolute"
+03/02/2025,0.0,Eosinophils
+03/02/2025,0.0,"Eosinophils, Absolute"
+03/02/2025,1.0,Hypochromia
+03/02/2025,46.2,Lymphocytes
+03/02/2025,3.7,"Lymphocytes, Absolute"
+03/02/2025,1.0,Microcytes
+03/02/2025,4.3,Monocytes
+03/02/2025,0.34,"Monocytes, Absolute"
+03/02/2025,48.7,Neutrophils
+03/02/2025,3.9,"Neutrophils, Absolute"
+03/02/2025,1.0,Target Cells
+03/04/2025,299.0,ALT
+03/04/2025,209.0,AST
+03/04/2025,2.0,Anisocytosis
+03/04/2025,7.0,"BUN, Bld"
+03/04/2025,0.0,Bands
+03/04/2025,0.9,Basophils
+03/04/2025,0.14,"Basophils, Absolute"
+03/04/2025,0.1,"Bilirubin, Direct"
+03/04/2025,86.0,C3 Complement
+03/04/2025,11.7,C4 Complement
+03/04/2025,0.1,Creatinine
+03/04/2025,0.0,Eosinophils
+03/04/2025,0.0,"Eosinophils, Absolute"
+03/04/2025,13.0,GGT
+03/04/2025,35.5,Hematocrit
+03/04/2025,10.7,Hgb
+03/04/2025,2.7,High-Sensitivity Troponin I
+03/04/2025,2.0,Hypochromia
+03/04/2025,0.9,INR
+03/04/2025,67.0,Lymphocytes
+03/04/2025,10.12,"Lymphocytes, Absolute"
+03/04/2025,16.9,MCH
+03/04/2025,30.1,MCHC
+03/04/2025,56.1,MCV
+03/04/2025,8.8,MPV
+03/04/2025,3.0,Microcytes
+03/04/2025,11.3,Monocytes
+03/04/2025,1.71,"Monocytes, Absolute"
+03/04/2025,20.0,Neutrophils
+03/04/2025,3.02,"Neutrophils, Absolute"
+03/04/2025,22.5,PTT
+03/04/2025,334.0,Platelet
+03/04/2025,1.0,Polychromasia
+03/04/2025,12.3,Protime
+03/04/2025,6.33,RBC
+03/04/2025,18.5,RDW
+03/04/2025,1.0,Schistocytes
+03/04/2025,1.0,Target Cells
+03/04/2025,0.2,Total Bilirubin
+03/04/2025,8781.0,Total CK
+03/04/2025,15.1,WBC
+03/11/2025,276.0,ALT
+03/11/2025,237.0,AST
+03/11/2025,2.0,Anisocytosis
+03/11/2025,6.0,"BUN, Bld"
+03/11/2025,0.0,Bands
+03/11/2025,0.8,Basophils
+03/11/2025,0.09,"Basophils, Absolute"
+03/11/2025,0.2,"Bilirubin, Direct"
+03/11/2025,92.7,C3 Complement
+03/11/2025,15.9,C4 Complement
+03/11/2025,0.13,Creatinine
+03/11/2025,0.0,Eosinophils
+03/11/2025,0.0,"Eosinophils, Absolute"
+03/11/2025,17.0,GGT
+03/11/2025,36.0,Hematocrit
+03/11/2025,10.9,Hgb
+03/11/2025,2.7,High-Sensitivity Troponin I
+03/11/2025,0.9,INR
+03/11/2025,61.9,Lymphocytes
+03/11/2025,6.87,"Lymphocytes, Absolute"
+03/11/2025,17.0,MCH
+03/11/2025,30.3,MCHC
+03/11/2025,56.3,MCV
+03/11/2025,9.1,MPV
+03/11/2025,3.0,Microcytes
+03/11/2025,13.6,Monocytes
+03/11/2025,1.51,"Monocytes, Absolute"
+03/11/2025,23.7,Neutrophils
+03/11/2025,2.63,"Neutrophils, Absolute"
+03/11/2025,21.8,PTT
+03/11/2025,477.0,Platelet
+03/11/2025,12.7,Protime
+03/11/2025,6.4,RBC
+03/11/2025,18.1,RDW
+03/11/2025,1.0,Schistocytes
+03/11/2025,1.0,Target Cells
+03/11/2025,0.4,Total Bilirubin
+03/11/2025,8670.0,Total CK
+03/11/2025,11.1,WBC
+03/18/2025,252.0,ALT
+03/18/2025,204.0,AST
+03/18/2025,2.0,Anisocytosis
+03/18/2025,5.0,"BUN, Bld"
+03/18/2025,0.0,Bands
+03/18/2025,0.8,Basophils
+03/18/2025,0.12,"Basophils, Absolute"
+03/18/2025,0.2,"Bilirubin, Direct"
+03/18/2025,97.6,C3 Complement
+03/18/2025,17.7,C4 Complement
+03/18/2025,0.1,Creatinine
+03/18/2025,0.0,Eosinophils
+03/18/2025,0.0,"Eosinophils, Absolute"
+03/18/2025,17.0,GGT
+03/18/2025,35.3,Hematocrit
+03/18/2025,10.8,Hgb
+03/18/2025,2.7,High-Sensitivity Troponin I
+03/18/2025,1.0,Hypochromia
+03/18/2025,0.9,INR
+03/18/2025,63.6,Lymphocytes
+03/18/2025,9.16,"Lymphocytes, Absolute"
+03/18/2025,17.1,MCH
+03/18/2025,30.6,MCHC
+03/18/2025,55.9,MCV
+03/18/2025,9.1,MPV
+03/18/2025,2.0,Microcytes
+03/18/2025,3.3,Monocytes
+03/18/2025,0.48,"Monocytes, Absolute"
+03/18/2025,32.2,Neutrophils
+03/18/2025,4.64,"Neutrophils, Absolute"
+03/18/2025,22.5,PTT
+03/18/2025,586.0,Platelet
+03/18/2025,12.5,Protime
+03/18/2025,6.31,RBC
+03/18/2025,18.7,RDW
+03/18/2025,1.0,Schistocytes
+03/18/2025,1.0,Target Cells
+03/18/2025,0.3,Total Bilirubin
+03/18/2025,9218.0,Total CK
+03/18/2025,14.4,WBC
+03/25/2025,205.0,ALT
+03/25/2025,4.25,ANC
+03/25/2025,162.0,AST
+03/25/2025,2.0,Anisocytosis
+03/25/2025,0.6,Auto IG%
+03/25/2025,6.0,"BUN, Bld"
+03/25/2025,0.3,Basophils
+03/25/2025,0.04,"Basophils, Absolute"
+03/25/2025,0.1,"Bilirubin, Direct"
+03/25/2025,104.6,C3 Complement
+03/25/2025,19.8,C4 Complement
+03/25/2025,0.14,Creatinine
+03/25/2025,0.8,Eosinophils
+03/25/2025,0.12,"Eosinophils, Absolute"
+03/25/2025,15.0,GGT
+03/25/2025,37.1,Hematocrit
+03/25/2025,11.2,Hgb
+03/25/2025,4.5,High-Sensitivity Troponin I
+03/25/2025,0.9,INR
+03/25/2025,58.9,Lymphocytes
+03/25/2025,8.48,"Lymphocytes, Absolute"
+03/25/2025,17.1,MCH
+03/25/2025,30.2,MCHC
+03/25/2025,56.6,MCV
+03/25/2025,9.1,MPV
+03/25/2025,1.0,Microcytes
+03/25/2025,9.9,Monocytes
+03/25/2025,1.43,"Monocytes, Absolute"
+03/25/2025,29.5,Neutrophils
+03/25/2025,21.2,PTT
+03/25/2025,553.0,Platelet
+03/25/2025,12.2,Protime
+03/25/2025,6.56,RBC
+03/25/2025,18.7,RDW
+03/25/2025,1.0,Schistocytes
+03/25/2025,1.0,Target Cells
+03/25/2025,1.0,Tear Drop Cells
+03/25/2025,0.3,Total Bilirubin
+03/25/2025,5194.0,Total CK
+03/25/2025,14.4,WBC
+04/01/2025,191.0,ALT
+04/01/2025,141.0,AST
+04/01/2025,6.0,"BUN, Bld"
+04/01/2025,0.0,Bands
+04/01/2025,0.8,Basophils
+04/01/2025,0.11,"Basophils, Absolute"
+04/01/2025,0.2,"Bilirubin, Direct"
+04/01/2025,100.2,C3 Complement
+04/01/2025,18.0,C4 Complement
+04/01/2025,0.1,Creatinine
+04/01/2025,0.8,Eosinophils
+04/01/2025,0.11,"Eosinophils, Absolute"
+04/01/2025,19.0,GGT
+04/01/2025,37.4,Hematocrit
+04/01/2025,11.3,Hgb
+04/01/2025,4.9,High-Sensitivity Troponin I
+04/01/2025,1.0,Hypochromia
+04/01/2025,0.9,INR
+04/01/2025,66.7,Lymphocytes
+04/01/2025,9.41,"Lymphocytes, Absolute"
+04/01/2025,17.1,MCH
+04/01/2025,30.2,MCHC
+04/01/2025,56.7,MCV
+04/01/2025,8.8,MPV
+04/01/2025,3.0,Microcytes
+04/01/2025,5.0,Monocytes
+04/01/2025,0.68,"Monocytes, Absolute"
+04/01/2025,24.2,Neutrophils
+04/01/2025,3.29,"Neutrophils, Absolute"
+04/01/2025,1.0,Ovalocytes
+04/01/2025,22.1,PTT
+04/01/2025,462.0,Platelet
+04/01/2025,12.2,Protime
+04/01/2025,6.6,RBC
+04/01/2025,18.8,RDW
+04/01/2025,1.0,Schistocytes
+04/01/2025,0.3,Total Bilirubin
+04/01/2025,4434.0,Total CK
+04/01/2025,13.6,WBC
+04/08/2025,183.0,ALT
+04/08/2025,130.0,AST
+04/08/2025,2.0,Anisocytosis
+04/08/2025,7.0,"BUN, Bld"
+04/08/2025,0.0,Bands
+04/08/2025,1.7,Basophils
+04/08/2025,0.22,"Basophils, Absolute"
+04/08/2025,0.1,"Bilirubin, Direct"
+04/08/2025,110.7,C3 Complement
+04/08/2025,21.1,C4 Complement
+04/08/2025,0.18,Creatinine
+04/08/2025,0.0,Eosinophils
+04/08/2025,0.0,"Eosinophils, Absolute"
+04/08/2025,16.0,GGT
+04/08/2025,37.7,Hematocrit
+04/08/2025,11.6,Hgb
+04/08/2025,4.3,High-Sensitivity Troponin I
+04/08/2025,1.0,Hypochromia
+04/08/2025,0.8,INR
+04/08/2025,51.7,Lymphocytes
+04/08/2025,7.96,"Lymphocytes, Absolute"
+04/08/2025,17.3,MCH
+04/08/2025,30.8,MCHC
+04/08/2025,56.3,MCV
+04/08/2025,8.7,MPV
+04/08/2025,3.0,Microcytes
+04/08/2025,3.4,Monocytes
+04/08/2025,0.45,"Monocytes, Absolute"
+04/08/2025,34.5,Neutrophils
+04/08/2025,4.55,"Neutrophils, Absolute"
+04/08/2025,22.3,PTT
+04/08/2025,527.0,Platelet
+04/08/2025,11.9,Protime
+04/08/2025,6.7,RBC
+04/08/2025,19.3,RDW
+04/08/2025,1.0,Schistocytes
+04/08/2025,1.0,Target Cells
+04/08/2025,0.3,Total Bilirubin
+04/08/2025,3807.0,Total CK
+04/08/2025,13.2,WBC
+04/15/2025,155.0,ALT
+04/15/2025,135.0,AST
+04/15/2025,2.0,Anisocytosis
+04/15/2025,9.0,"BUN, Bld"
+04/15/2025,0.0,Bands
+04/15/2025,0.8,Basophils
+04/15/2025,0.11,"Basophils, Absolute"
+04/15/2025,0.3,"Bilirubin, Direct"
+04/15/2025,111.1,C3 Complement
+04/15/2025,19.7,C4 Complement
+04/15/2025,0.1,Creatinine
+04/15/2025,1.7,Eosinophils
+04/15/2025,0.24,"Eosinophils, Absolute"
+04/15/2025,22.0,GGT
+04/15/2025,36.2,Hematocrit
+04/15/2025,11.1,Hgb
+04/15/2025,7.7,High-Sensitivity Troponin I
+04/15/2025,2.0,Hypochromia
+04/15/2025,0.9,INR
+04/15/2025,58.5,Lymphocytes
+04/15/2025,8.36,"Lymphocytes, Absolute"
+04/15/2025,17.3,MCH
+04/15/2025,30.7,MCHC
+04/15/2025,56.3,MCV
+04/15/2025,8.5,MPV
+04/15/2025,3.0,Microcytes
+04/15/2025,8.5,Monocytes
+04/15/2025,1.2,"Monocytes, Absolute"
+04/15/2025,29.7,Neutrophils
+04/15/2025,4.19,"Neutrophils, Absolute"
+04/15/2025,1.0,Ovalocytes
+04/15/2025,22.6,PTT
+04/15/2025,480.0,Platelet
+04/15/2025,1.0,Polychromasia
+04/15/2025,12.3,Protime
+04/15/2025,6.43,RBC
+04/15/2025,18.7,RDW
+04/15/2025,1.0,Schistocytes
+04/15/2025,0.3,Total Bilirubin
+04/15/2025,3008.0,Total CK
+04/15/2025,14.1,WBC
+04/23/2025,127.0,ALT
+04/23/2025,118.0,AST
+04/23/2025,2.0,Anisocytosis
+04/23/2025,8.0,"BUN, Bld"
+04/23/2025,0.0,Bands
+04/23/2025,0.0,Basophils
+04/23/2025,0.0,"Basophils, Absolute"
+04/23/2025,0.2,"Bilirubin, Direct"
+04/23/2025,114.2,C3 Complement
+04/23/2025,20.4,C4 Complement
+04/23/2025,0.1,Creatinine
+04/23/2025,0.9,Eosinophils
+04/23/2025,0.12,"Eosinophils, Absolute"
+04/23/2025,22.0,GGT
+04/23/2025,36.7,Hematocrit
+04/23/2025,11.3,Hgb
+04/23/2025,5.5,High-Sensitivity Troponin I
+04/23/2025,1.0,Hypochromia
+04/23/2025,0.9,INR
+04/23/2025,67.0,Lymphocytes
+04/23/2025,8.64,"Lymphocytes, Absolute"
+04/23/2025,17.4,MCH
+04/23/2025,30.8,MCHC
+04/23/2025,56.4,MCV
+04/23/2025,8.5,MPV
+04/23/2025,3.0,Microcytes
+04/23/2025,4.3,Monocytes
+04/23/2025,0.55,"Monocytes, Absolute"
+04/23/2025,27.8,Neutrophils
+04/23/2025,3.59,"Neutrophils, Absolute"
+04/23/2025,22.9,PTT
+04/23/2025,529.0,Platelet
+04/23/2025,12.3,Protime
+04/23/2025,6.51,RBC
+04/23/2025,18.9,RDW
+04/23/2025,1.0,Schistocytes
+04/23/2025,0.3,Total Bilirubin
+04/23/2025,2747.0,Total CK
+04/23/2025,12.9,WBC
+04/30/2025,174.0,ALT
+04/30/2025,201.0,AST
+04/30/2025,2.0,Anisocytosis
+04/30/2025,4.0,"BUN, Bld"
+04/30/2025,0.0,Bands
+04/30/2025,0.0,Basophils
+04/30/2025,0.0,"Basophils, Absolute"
+04/30/2025,0.1,"Bilirubin, Direct"
+04/30/2025,113.0,C3 Complement
+04/30/2025,20.1,C4 Complement
+04/30/2025,0.16,Creatinine
+04/30/2025,2.0,Eosinophils
+04/30/2025,0.28,"Eosinophils, Absolute"
+04/30/2025,15.0,GGT
+04/30/2025,33.7,Hematocrit
+04/30/2025,10.6,Hgb
+04/30/2025,22.9,High-Sensitivity Troponin I
+04/30/2025,1.0,Hypochromia
+04/30/2025,0.9,INR
+04/30/2025,45.0,Lymphocytes
+04/30/2025,6.21,"Lymphocytes, Absolute"
+04/30/2025,17.5,MCH
+04/30/2025,31.5,MCHC
+04/30/2025,55.5,MCV
+04/30/2025,8.8,MPV
+04/30/2025,1.0,Microcytes
+04/30/2025,7.0,Monocytes
+04/30/2025,0.97,"Monocytes, Absolute"
+04/30/2025,46.0,Neutrophils
+04/30/2025,6.35,"Neutrophils, Absolute"
+04/30/2025,23.8,PTT
+04/30/2025,424.0,Platelet
+04/30/2025,12.2,Protime
+04/30/2025,6.07,RBC
+04/30/2025,18.6,RDW
+04/30/2025,1.0,Schistocytes
+04/30/2025,1.0,Target Cells
+04/30/2025,1.0,Tear Drop Cells
+04/30/2025,0.3,Total Bilirubin
+04/30/2025,7041.0,Total CK
+04/30/2025,13.8,WBC
+05/06/2025,136.0,ALT
+05/06/2025,151.0,AST
+05/06/2025,2.0,Anisocytosis
+05/06/2025,5.0,"BUN, Bld"
+05/06/2025,0.0,Bands
+05/06/2025,0.0,Basophils
+05/06/2025,0.0,"Basophils, Absolute"
+05/06/2025,0.2,"Bilirubin, Direct"
+05/06/2025,115.0,C3 Complement
+05/06/2025,19.8,C4 Complement
+05/06/2025,0.1,Creatinine
+05/06/2025,0.8,Eosinophils
+05/06/2025,0.1,"Eosinophils, Absolute"
+05/06/2025,23.0,GGT
+05/06/2025,40.2,Hematocrit
+05/06/2025,12.2,Hgb
+05/06/2025,9.7,High-Sensitivity Troponin I
+05/06/2025,1.0,Hypochromia
+05/06/2025,0.8,INR
+05/06/2025,68.3,Lymphocytes
+05/06/2025,8.61,"Lymphocytes, Absolute"
+05/06/2025,17.2,MCH
+05/06/2025,30.3,MCHC
+05/06/2025,56.8,MCV
+05/06/2025,8.6,MPV
+05/06/2025,2.0,Microcytes
+05/06/2025,8.3,Monocytes
+05/06/2025,1.05,"Monocytes, Absolute"
+05/06/2025,22.5,Neutrophils
+05/06/2025,2.84,"Neutrophils, Absolute"
+05/06/2025,23.4,PTT
+05/06/2025,571.0,Platelet
+05/06/2025,11.9,Protime
+05/06/2025,7.08,RBC
+05/06/2025,19.6,RDW
+05/06/2025,1.0,Schistocytes
+05/06/2025,0.3,Total Bilirubin
+05/06/2025,6323.0,Total CK
+05/06/2025,12.6,WBC
+05/13/2025,119.0,ALT
+05/13/2025,109.0,AST
+05/13/2025,2.0,Anisocytosis
+05/13/2025,8.0,"BUN, Bld"
+05/13/2025,0.0,Bands
+05/13/2025,0.8,Basophils
+05/13/2025,0.09,"Basophils, Absolute"
+05/13/2025,0.2,"Bilirubin, Direct"
+05/13/2025,116.2,C3 Complement
+05/13/2025,19.4,C4 Complement
+05/13/2025,0.12,Creatinine
+05/13/2025,0.8,Eosinophils
+05/13/2025,0.09,"Eosinophils, Absolute"
+05/13/2025,21.0,GGT
+05/13/2025,38.7,Hematocrit
+05/13/2025,11.7,Hgb
+05/13/2025,4.6,High-Sensitivity Troponin I
+05/13/2025,0.9,INR
+05/13/2025,70.2,Lymphocytes
+05/13/2025,7.51,"Lymphocytes, Absolute"
+05/13/2025,17.1,MCH
+05/13/2025,30.2,MCHC
+05/13/2025,56.7,MCV
+05/13/2025,8.5,MPV
+05/13/2025,5.0,Monocytes
+05/13/2025,0.54,"Monocytes, Absolute"
+05/13/2025,22.3,Neutrophils
+05/13/2025,2.39,"Neutrophils, Absolute"
+05/13/2025,24.0,PTT
+05/13/2025,519.0,Platelet
+05/13/2025,12.3,Protime
+05/13/2025,6.83,RBC
+05/13/2025,19.0,RDW
+05/13/2025,0.3,Total Bilirubin
+05/13/2025,4228.0,Total CK
+05/13/2025,10.7,WBC
+05/20/2025,110.0,ALT
+05/20/2025,110.0,AST
+05/20/2025,7.0,"BUN, Bld"
+05/20/2025,0.0,Bands
+05/20/2025,0.8,Basophils
+05/20/2025,0.08,"Basophils, Absolute"
+05/20/2025,0.1,"Bilirubin, Direct"
+05/20/2025,120.2,C3 Complement
+05/20/2025,22.3,C4 Complement
+05/20/2025,0.17,Creatinine
+05/20/2025,2.5,Eosinophils
+05/20/2025,0.26,"Eosinophils, Absolute"
+05/20/2025,13.0,GGT
+05/20/2025,37.6,Hematocrit
+05/20/2025,11.4,Hgb
+05/20/2025,5.6,High-Sensitivity Troponin I
+05/20/2025,0.9,INR
+05/20/2025,61.2,Lymphocytes
+05/20/2025,6.24,"Lymphocytes, Absolute"
+05/20/2025,17.0,MCH
+05/20/2025,30.3,MCHC
+05/20/2025,56.0,MCV
+05/20/2025,8.5,MPV
+05/20/2025,9.9,Monocytes
+05/20/2025,1.01,"Monocytes, Absolute"
+05/20/2025,24.8,Neutrophils
+05/20/2025,2.53,"Neutrophils, Absolute"
+05/20/2025,24.1,PTT
+05/20/2025,490.0,Platelet
+05/20/2025,12.4,Protime
+05/20/2025,6.71,RBC
+05/20/2025,19.1,RDW
+05/20/2025,0.3,Total Bilirubin
+05/20/2025,4613.0,Total CK
+05/20/2025,10.2,WBC
+06/03/2025,158.0,ALT
+06/03/2025,155.0,AST
+06/03/2025,2.0,Anisocytosis
+06/03/2025,5.0,"BUN, Bld"
+06/03/2025,0.0,Bands
+06/03/2025,0.8,Basophils
+06/03/2025,0.07,"Basophils, Absolute"
+06/03/2025,0.1,"Bilirubin, Direct"
+06/03/2025,102.9,C3 Complement
+06/03/2025,16.4,C4 Complement
+06/03/2025,0.18,Creatinine
+06/03/2025,0.8,Eosinophils
+06/03/2025,0.07,"Eosinophils, Absolute"
+06/03/2025,11.0,GGT
+06/03/2025,34.2,Hematocrit
+06/03/2025,10.5,Hgb
+06/03/2025,3.9,High-Sensitivity Troponin I
+06/03/2025,0.9,INR
+06/03/2025,54.2,Lymphocytes
+06/03/2025,5.06,"Lymphocytes, Absolute"
+06/03/2025,17.3,MCH
+06/03/2025,30.7,MCHC
+06/03/2025,56.3,MCV
+06/03/2025,8.6,MPV
+06/03/2025,2.0,Microcytes
+06/03/2025,7.5,Monocytes
+06/03/2025,0.69,"Monocytes, Absolute"
+06/03/2025,35.0,Neutrophils
+06/03/2025,3.22,"Neutrophils, Absolute"
+06/03/2025,1.0,Ovalocytes
+06/03/2025,25.7,PTT
+06/03/2025,474.0,Platelet
+06/03/2025,12.5,Protime
+06/03/2025,6.08,RBC
+06/03/2025,18.7,RDW
+06/03/2025,0.2,Total Bilirubin
+06/03/2025,8147.0,Total CK
+06/03/2025,9.2,WBC
+06/24/2025,221,ALT
+06/24/2025,253,AST
+06/24/2025,9,"BUN, Bld"
+06/24/2025,0.0,Bands
+06/24/2025,0.9,Basophils
+06/24/2025,0.09,"Basophils, Absolute"
+06/24/2025,0.1,"Bilirubin, Direct"
+06/24/2025,117.8,C3 Complement
+06/24/2025,18.9,C4 Complement
+06/24/2025,0.12,Creatinine
+06/24/2025,4.3,Eosinophils
+06/24/2025,0.44,"Eosinophils, Absolute"
+06/24/2025,15,GGT
+06/24/2025,31.9,Hematocrit
+06/24/2025,10.0,Hgb
+06/24/2025,4.60,High-Sensitivity Troponin I
+06/24/2025,0.9,INR
+06/24/2025,53.8,Lymphocytes
+06/24/2025,5.54,"Lymphocytes, Absolute"
+06/24/2025,17.5,MCH
+06/24/2025,31.3,MCHC
+06/24/2025,55.8,MCV
+06/24/2025,8.9,MPV
+06/24/2025,5.1,Monocytes
+06/24/2025,0.53,"Monocytes, Absolute"
+06/24/2025,35.9,Neutrophils
+06/24/2025,3.70,"Neutrophils, Absolute"
+06/24/2025,25.5,PTT
+06/24/2025,479,Platelet
+06/24/2025,12.4,Protime
+06/24/2025,5.72,RBC
+06/24/2025,17.0,RDW
+06/24/2025,2,Target Cells
+06/24/2025,1,Tear Drop Cells
+06/24/2025,0.3,Total Bilirubin
+06/24/2025,16711,Total CK
+06/24/2025,10.3,WBC
+08/14/2025,281,ALT
+08/14/2025,3.64,ANC
+08/14/2025,245,AST
+08/14/2025,4.3,Albumin
+08/14/2025,123,Alkaline Phosphatase
+08/14/2025,9,Anion Gap
+08/14/2025,0.3,Auto IG%
+08/14/2025,10.0,BNP
+08/14/2025,5,"BUN, Bld"
+08/14/2025,0.6,Basophils
+08/14/2025,0.06,"Basophils, Absolute"
+08/14/2025,25,CO2
+08/14/2025,9.9,Calcium
+08/14/2025,106,Chloride
+08/14/2025,0.13,Creatinine
+08/14/2025,0.81,Cystatin C
+08/14/2025,5.5,Eosinophils
+08/14/2025,0.53,"Eosinophils, Absolute"
+08/14/2025,11.5,Ferritin
+08/14/2025,121,Glucose Random
+08/14/2025,34.5,Hematocrit
+08/14/2025,10.8,Hgb
+08/14/2025,2.70,High-Sensitivity Troponin I
+08/14/2025,59,Iron
+08/14/2025,48.6,Lymphocytes
+08/14/2025,4.67,"Lymphocytes, Absolute"
+08/14/2025,17.9,MCH
+08/14/2025,31.3,MCHC
+08/14/2025,57.2,MCV
+08/14/2025,9.0,MPV
+08/14/2025,7.1,Monocytes
+08/14/2025,0.68,"Monocytes, Absolute"
+08/14/2025,37.9,Neutrophils
+08/14/2025,501,Platelet
+08/14/2025,4.4,Potassium
+08/14/2025,6.03,RBC
+08/14/2025,17.2,RDW
+08/14/2025,1.2,Reticulocytes
+08/14/2025,140,Sodium
+08/14/2025,1,Target Cells
+08/14/2025,0.3,Total Bilirubin
+08/14/2025,13930,Total CK
+08/14/2025,7.5,Total Protein
+08/14/2025,9.6,WBC
+02/12/2026,515,ALT
+02/12/2026,2.80,ANC
+02/12/2026,319,AST
+02/12/2026,4.3,Albumin
+02/12/2026,103,Alkaline Phosphatase
+02/12/2026,10,Anion Gap
+02/12/2026,0.3,Auto IG%
+02/12/2026,10.0,BNP
+02/12/2026,6,"BUN, Bld"
+02/12/2026,0.7,Basophils
+02/12/2026,0.05,"Basophils, Absolute"
+02/12/2026,22,CO2
+02/12/2026,9.6,Calcium
+02/12/2026,106,Chloride
+02/12/2026,0.10,Creatinine
+02/12/2026,0.80,Cystatin C
+02/12/2026,4.3,Eosinophils
+02/12/2026,0.32,"Eosinophils, Absolute"
+02/12/2026,13,GGT
+02/12/2026,87,Glucose Random
+02/12/2026,34.8,Hematocrit
+02/12/2026,10.7,Hgb
+02/12/2026,2.70,High-Sensitivity Troponin I
+02/12/2026,47.6,Lymphocytes
+02/12/2026,3.52,"Lymphocytes, Absolute"
+02/12/2026,17.2,MCH
+02/12/2026,30.7,MCHC
+02/12/2026,55.9,MCV
+02/12/2026,8.7,MPV
+02/12/2026,9.2,Monocytes
+02/12/2026,0.68,"Monocytes, Absolute"
+02/12/2026,37.9,Neutrophils
+02/12/2026,1,Ovalocytes
+02/12/2026,597,Platelet
+02/12/2026,3.5,Potassium
+02/12/2026,6.22,RBC
+02/12/2026,17.2,RDW
+02/12/2026,1,Schistocytes
+02/12/2026,138,Sodium
+02/12/2026,0.3,Total Bilirubin
+02/12/2026,11435,Total CK
+02/12/2026,6.9,Total Protein
+02/12/2026,7.4,WBC
+06/24/2026,2.89,ANC
+06/24/2026,2,Anisocytosis
+06/24/2026,0.5,Auto IG%
+06/24/2026,0.4,Basophils
+06/24/2026,0.03,"Basophils, Absolute"
+06/24/2026,2.8,Eosinophils
+06/24/2026,0.23,"Eosinophils, Absolute"
+06/24/2026,35.3,Hematocrit
+06/24/2026,10.8,Hgb
+06/24/2026,53.2,Lymphocytes
+06/24/2026,4.36,"Lymphocytes, Absolute"
+06/24/2026,17.1,MCH
+06/24/2026,30.6,MCHC
+06/24/2026,55.9,MCV
+06/24/2026,8.8,MPV
+06/24/2026,3,Microcytes
+06/24/2026,7.8,Monocytes
+06/24/2026,0.64,"Monocytes, Absolute"
+06/24/2026,35.3,Neutrophils
+06/24/2026,394,Platelet
+06/24/2026,6.31,RBC
+06/24/2026,18.0,RDW
+06/24/2026,1,Schistocytes
+06/24/2026,8.2,WBC

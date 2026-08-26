@@ -742,9 +742,9 @@ Date,Value,Parameter
 06/03/2025,0.2,Total Bilirubin
 06/03/2025,8147.0,Total CK
 06/03/2025,9.2,WBC
-06/24/2025,221,ALT
-06/24/2025,253,AST
-06/24/2025,9,"BUN, Bld"
+06/24/2025,221.0,ALT
+06/24/2025,253.0,AST
+06/24/2025,9.0,"BUN, Bld"
 06/24/2025,0.0,Bands
 06/24/2025,0.9,Basophils
 06/24/2025,0.09,"Basophils, Absolute"
@@ -754,10 +754,10 @@ Date,Value,Parameter
 06/24/2025,0.12,Creatinine
 06/24/2025,4.3,Eosinophils
 06/24/2025,0.44,"Eosinophils, Absolute"
-06/24/2025,15,GGT
+06/24/2025,15.0,GGT
 06/24/2025,31.9,Hematocrit
 06/24/2025,10.0,Hgb
-06/24/2025,4.60,High-Sensitivity Troponin I
+06/24/2025,4.6,High-Sensitivity Troponin I
 06/24/2025,0.9,INR
 06/24/2025,53.8,Lymphocytes
 06/24/2025,5.54,"Lymphocytes, Absolute"
@@ -768,41 +768,41 @@ Date,Value,Parameter
 06/24/2025,5.1,Monocytes
 06/24/2025,0.53,"Monocytes, Absolute"
 06/24/2025,35.9,Neutrophils
-06/24/2025,3.70,"Neutrophils, Absolute"
+06/24/2025,3.7,"Neutrophils, Absolute"
 06/24/2025,25.5,PTT
-06/24/2025,479,Platelet
+06/24/2025,479.0,Platelet
 06/24/2025,12.4,Protime
 06/24/2025,5.72,RBC
 06/24/2025,17.0,RDW
-06/24/2025,2,Target Cells
-06/24/2025,1,Tear Drop Cells
+06/24/2025,2.0,Target Cells
+06/24/2025,1.0,Tear Drop Cells
 06/24/2025,0.3,Total Bilirubin
-06/24/2025,16711,Total CK
+06/24/2025,16711.0,Total CK
 06/24/2025,10.3,WBC
-08/14/2025,281,ALT
+08/14/2025,281.0,ALT
 08/14/2025,3.64,ANC
-08/14/2025,245,AST
+08/14/2025,245.0,AST
 08/14/2025,4.3,Albumin
-08/14/2025,123,Alkaline Phosphatase
-08/14/2025,9,Anion Gap
+08/14/2025,123.0,Alkaline Phosphatase
+08/14/2025,9.0,Anion Gap
 08/14/2025,0.3,Auto IG%
 08/14/2025,10.0,BNP
-08/14/2025,5,"BUN, Bld"
+08/14/2025,5.0,"BUN, Bld"
 08/14/2025,0.6,Basophils
 08/14/2025,0.06,"Basophils, Absolute"
-08/14/2025,25,CO2
+08/14/2025,25.0,CO2
 08/14/2025,9.9,Calcium
-08/14/2025,106,Chloride
+08/14/2025,106.0,Chloride
 08/14/2025,0.13,Creatinine
 08/14/2025,0.81,Cystatin C
 08/14/2025,5.5,Eosinophils
 08/14/2025,0.53,"Eosinophils, Absolute"
 08/14/2025,11.5,Ferritin
-08/14/2025,121,Glucose Random
+08/14/2025,121.0,Glucose Random
 08/14/2025,34.5,Hematocrit
 08/14/2025,10.8,Hgb
-08/14/2025,2.70,High-Sensitivity Troponin I
-08/14/2025,59,Iron
+08/14/2025,2.7,High-Sensitivity Troponin I
+08/14/2025,59.0,Iron
 08/14/2025,48.6,Lymphocytes
 08/14/2025,4.67,"Lymphocytes, Absolute"
 08/14/2025,17.9,MCH
@@ -812,40 +812,40 @@ Date,Value,Parameter
 08/14/2025,7.1,Monocytes
 08/14/2025,0.68,"Monocytes, Absolute"
 08/14/2025,37.9,Neutrophils
-08/14/2025,501,Platelet
+08/14/2025,501.0,Platelet
 08/14/2025,4.4,Potassium
 08/14/2025,6.03,RBC
 08/14/2025,17.2,RDW
 08/14/2025,1.2,Reticulocytes
-08/14/2025,140,Sodium
-08/14/2025,1,Target Cells
+08/14/2025,140.0,Sodium
+08/14/2025,1.0,Target Cells
 08/14/2025,0.3,Total Bilirubin
-08/14/2025,13930,Total CK
+08/14/2025,13930.0,Total CK
 08/14/2025,7.5,Total Protein
 08/14/2025,9.6,WBC
-02/12/2026,515,ALT
-02/12/2026,2.80,ANC
-02/12/2026,319,AST
+02/12/2026,515.0,ALT
+02/12/2026,2.8,ANC
+02/12/2026,319.0,AST
 02/12/2026,4.3,Albumin
-02/12/2026,103,Alkaline Phosphatase
-02/12/2026,10,Anion Gap
+02/12/2026,103.0,Alkaline Phosphatase
+02/12/2026,10.0,Anion Gap
 02/12/2026,0.3,Auto IG%
 02/12/2026,10.0,BNP
-02/12/2026,6,"BUN, Bld"
+02/12/2026,6.0,"BUN, Bld"
 02/12/2026,0.7,Basophils
 02/12/2026,0.05,"Basophils, Absolute"
-02/12/2026,22,CO2
+02/12/2026,22.0,CO2
 02/12/2026,9.6,Calcium
-02/12/2026,106,Chloride
-02/12/2026,0.10,Creatinine
-02/12/2026,0.80,Cystatin C
+02/12/2026,106.0,Chloride
+02/12/2026,0.1,Creatinine
+02/12/2026,0.8,Cystatin C
 02/12/2026,4.3,Eosinophils
 02/12/2026,0.32,"Eosinophils, Absolute"
-02/12/2026,13,GGT
-02/12/2026,87,Glucose Random
+02/12/2026,13.0,GGT
+02/12/2026,87.0,Glucose Random
 02/12/2026,34.8,Hematocrit
 02/12/2026,10.7,Hgb
-02/12/2026,2.70,High-Sensitivity Troponin I
+02/12/2026,2.7,High-Sensitivity Troponin I
 02/12/2026,47.6,Lymphocytes
 02/12/2026,3.52,"Lymphocytes, Absolute"
 02/12/2026,17.2,MCH
@@ -855,19 +855,19 @@ Date,Value,Parameter
 02/12/2026,9.2,Monocytes
 02/12/2026,0.68,"Monocytes, Absolute"
 02/12/2026,37.9,Neutrophils
-02/12/2026,1,Ovalocytes
-02/12/2026,597,Platelet
+02/12/2026,1.0,Ovalocytes
+02/12/2026,597.0,Platelet
 02/12/2026,3.5,Potassium
 02/12/2026,6.22,RBC
 02/12/2026,17.2,RDW
-02/12/2026,1,Schistocytes
-02/12/2026,138,Sodium
+02/12/2026,1.0,Schistocytes
+02/12/2026,138.0,Sodium
 02/12/2026,0.3,Total Bilirubin
-02/12/2026,11435,Total CK
+02/12/2026,11435.0,Total CK
 02/12/2026,6.9,Total Protein
 02/12/2026,7.4,WBC
 06/24/2026,2.89,ANC
-06/24/2026,2,Anisocytosis
+06/24/2026,2.0,Anisocytosis
 06/24/2026,0.5,Auto IG%
 06/24/2026,0.4,Basophils
 06/24/2026,0.03,"Basophils, Absolute"
@@ -881,12 +881,115 @@ Date,Value,Parameter
 06/24/2026,30.6,MCHC
 06/24/2026,55.9,MCV
 06/24/2026,8.8,MPV
-06/24/2026,3,Microcytes
+06/24/2026,3.0,Microcytes
 06/24/2026,7.8,Monocytes
 06/24/2026,0.64,"Monocytes, Absolute"
 06/24/2026,35.3,Neutrophils
-06/24/2026,394,Platelet
+06/24/2026,394.0,Platelet
 06/24/2026,6.31,RBC
 06/24/2026,18.0,RDW
-06/24/2026,1,Schistocytes
+06/24/2026,1.0,Schistocytes
 06/24/2026,8.2,WBC
+07/08/2026,2.73,ANC
+07/08/2026,2,Anisocytosis
+07/08/2026,0.5,Auto IG%
+07/08/2026,0.5,Basophils
+07/08/2026,0.04,"Basophils, Absolute"
+07/08/2026,3.4,Eosinophils
+07/08/2026,0.27,"Eosinophils, Absolute"
+07/08/2026,35.8,Hematocrit
+07/08/2026,11.0,Hgb
+07/08/2026,1,Hypochromia
+07/08/2026,53.7,Lymphocytes
+07/08/2026,4.24,"Lymphocytes, Absolute"
+07/08/2026,17.5,MCH
+07/08/2026,30.7,MCHC
+07/08/2026,56.8,MCV
+07/08/2026,8.8,MPV
+07/08/2026,1,Microcytes
+07/08/2026,7.4,Monocytes
+07/08/2026,0.58,"Monocytes, Absolute"
+07/08/2026,34.5,Neutrophils
+07/08/2026,1,Ovalocytes
+07/08/2026,296,Platelet
+07/08/2026,6.30,RBC
+07/08/2026,19.3,RDW
+07/08/2026,1,Schistocytes
+07/08/2026,15210,Total CK
+07/08/2026,7.9,WBC
+07/22/2026,2,Anisocytosis
+07/22/2026,0.0,Bands
+07/22/2026,0.0,Basophils
+07/22/2026,0.00,"Basophils, Absolute"
+07/22/2026,3.0,Eosinophils
+07/22/2026,0.21,"Eosinophils, Absolute"
+07/22/2026,34.3,Hematocrit
+07/22/2026,10.5,Hgb
+07/22/2026,80.0,Lymphocytes
+07/22/2026,5.52,"Lymphocytes, Absolute"
+07/22/2026,17.4,MCH
+07/22/2026,30.6,MCHC
+07/22/2026,56.8,MCV
+07/22/2026,6.0,Monocytes
+07/22/2026,0.41,"Monocytes, Absolute"
+07/22/2026,11.0,Neutrophils
+07/22/2026,0.76,"Neutrophils, Absolute"
+07/22/2026,248,Platelet
+07/22/2026,6.04,RBC
+07/22/2026,20.4,RDW
+07/22/2026,6.9,WBC
+07/29/2026,1.76,ANC
+07/29/2026,2,Anisocytosis
+07/29/2026,0.5,Auto IG%
+07/29/2026,0.5,Basophils
+07/29/2026,0.03,"Basophils, Absolute"
+07/29/2026,5.9,Eosinophils
+07/29/2026,0.37,"Eosinophils, Absolute"
+07/29/2026,31.9,Hematocrit
+07/29/2026,9.9,Hgb
+07/29/2026,1,Hypochromia
+07/29/2026,55.2,Lymphocytes
+07/29/2026,3.48,"Lymphocytes, Absolute"
+07/29/2026,18.0,MCH
+07/29/2026,31.0,MCHC
+07/29/2026,57.9,MCV
+07/29/2026,9.4,MPV
+07/29/2026,1,Microcytes
+07/29/2026,10.0,Monocytes
+07/29/2026,0.63,"Monocytes, Absolute"
+07/29/2026,27.9,Neutrophils
+07/29/2026,1,Ovalocytes
+07/29/2026,241,Platelet
+07/29/2026,5.51,RBC
+07/29/2026,20.3,RDW
+07/29/2026,1,Schistocytes
+07/29/2026,1,Target Cells
+07/29/2026,1,Tear Drop Cells
+07/29/2026,6.3,WBC
+08/05/2026,1.92,ANC
+08/05/2026,2,Anisocytosis
+08/05/2026,1.1,Auto IG%
+08/05/2026,0.3,Basophils
+08/05/2026,0.02,"Basophils, Absolute"
+08/05/2026,4.6,Eosinophils
+08/05/2026,0.29,"Eosinophils, Absolute"
+08/05/2026,31.9,Hematocrit
+08/05/2026,10.1,Hgb
+08/05/2026,1,Hypochromia
+08/05/2026,54.1,Lymphocytes
+08/05/2026,3.41,"Lymphocytes, Absolute"
+08/05/2026,18.3,MCH
+08/05/2026,31.7,MCHC
+08/05/2026,57.7,MCV
+08/05/2026,8.9,MPV
+08/05/2026,1,Microcytes
+08/05/2026,9.4,Monocytes
+08/05/2026,0.59,"Monocytes, Absolute"
+08/05/2026,30.5,Neutrophils
+08/05/2026,1,Ovalocytes
+08/05/2026,304,Platelet
+08/05/2026,1,Polychromasia
+08/05/2026,5.53,RBC
+08/05/2026,20.8,RDW
+08/05/2026,1,Schistocytes
+08/05/2026,6.3,WBC

@@ -4,6 +4,7 @@ import threading
 import subprocess
 import sys
 import os
+from datetime import datetime
 import ipqr
 from all_dataframes import *
 from all_styles_for_df import *
@@ -20,7 +21,7 @@ from streamlit_components import (
     show_trend_cards,
     show_high_level_summary, # Added new function import
 )
-from all_dataframes import save_meds_notes_data # Import the save function
+from all_dataframes import save_meds_notes_data, export_latest_labs_to_pdf # Import the save and PDF export functions
 
 # ── Data ───────────────────────────────────────────────────────────────────────
 normal_ranges        = get_labs_normal_ranges()
@@ -124,6 +125,32 @@ with st.sidebar:
                 continue
         if not launched:
             st.sidebar.error("Could not find a terminal emulator (gnome-terminal / xterm / konsole). Run `fetch_mychart.py` manually from your terminal.")
+
+    # ── Export to PDF button ───────────────────────────────────────────────────
+    if st.button("📄 Export to PDF", use_container_width=True, help="Export latest lab parameters to PDF"):
+        try:
+            # Generate timestamped filename
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            pdf_filename = f"lab_report_{timestamp}.pdf"
+            pdf_path = os.path.join(_script_dir, pdf_filename)
+            
+            # Generate PDF
+            export_latest_labs_to_pdf(pdf_path)
+            
+            st.sidebar.success(f"✅ PDF exported successfully!")
+            st.sidebar.info(f"Saved as: {pdf_filename}")
+            
+            # Provide download button
+            with open(pdf_path, "rb") as pdf_file:
+                st.sidebar.download_button(
+                    label="⬇️ Download PDF",
+                    data=pdf_file.read(),
+                    file_name=pdf_filename,
+                    mime="application/pdf",
+                    use_container_width=True
+                )
+        except Exception as e:
+            st.sidebar.error(f"❌ Failed to export PDF: {str(e)}")
 
 # ── Sections ───────────────────────────────────────────────────────────────────
 if section == "📋 Summary":

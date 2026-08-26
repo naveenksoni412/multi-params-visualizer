@@ -6,6 +6,11 @@ import json
 from collections import defaultdict
 import os
 import re
+from reportlab.lib.pagesizes import letter
+from reportlab.lib import colors
+from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+from reportlab.lib.units import inch
+from reportlab.platypus import SimpleDocTemplate, Table, TableStyle, Paragraph, Spacer
 
 # Define the path to the JSON file for meds and health params
 MEDS_HEALTH_PARAMS_JSON = os.path.join(os.path.dirname(__file__), 'data', 'meds_and_health_params.json')
@@ -154,3 +159,145 @@ def save_meds_notes_data(df: pd.DataFrame):
     
     # For now, we'll just save and assume Streamlit will re-run on next interaction.
     # If using @st.cache_data, you'd need to clear it.
+
+def export_latest_labs_to_pdf(output_path="latest_lab_report.pdf"):
+    """
+    Export the latest lab parameters with their values, date, and normal ranges to a PDF file.
+    
+    Args:
+        output_path (str): Path where the PDF file should be saved
+    
+    Returns:
+        str: Path to the generated PDF file
+    """
+    # Get the latest lab data and normal ranges
+    labs_df = get_labs_data_df()
+    normal_ranges = get_labs_normal_ranges()
+    
+    # Get the latest date column
+    if len(labs_df.columns) == 0:
+        raise ValueError("No lab data available")
+    
+    latest_date = labs_df.columns[-1]  # Last column is the latest date
+    latest_values = labs_df[latest_date]
+    
+    # Create PDF document
+    doc = SimpleDocTemplate(output_path, pagesize=letter)
+    elements = []
+    styles = getSampleStyleSheet()
+    
+    # Add title
+    title_style = ParagraphStyle(
+        'CustomTitle',
+        parent=styles['Heading1'],
+        fontSize=18,
+        textColor=colors.darkblue,
+        spaceAfter=30,
+        alignment=1  # Center alignment
+    )
+    elements.append(Paragraph("Lab Parameters Report", title_style))
+    elements.append(Spacer(1, 0.2 * inch))
+    
+    # Add date
+    date_style = ParagraphStyle(
+        'CustomDate',
+        parent=styles['Normal'],
+        fontSize=12,
+        textColor=colors.black,
+        alignment=1
+    )
+    elements.append(Paragraph(f"Report Date: {latest_date}", date_style))
+    elements.append(Spacer(1, 0.3 * inch))
+    
+    # Prepare data for table
+    table_data = [["Parameter", "Value", "Unit", "Normal Range"]]
+    abnormal_rows = []  # Track which rows are abnormal for bold formatting
+    
+    for param in latest_values.index:
+        value = latest_values[param]
+        param_info = normal_ranges.get(param, {})
+        unit = param_info.get('unit', 'N/A')
+        min_val = param_info.get('min', 'N/A')
+        max_val = param_info.get('max', 'N/A')
+        description = param_info.get('description', '')
+        
+        # Format normal range
+        if min_val == 'N/A' or max_val == 'N/A':
+            normal_range = 'N/A'
+        elif min_val == 0 and max_val == 0:
+            normal_range = 'Absent (0)'
+        elif min_val == -1:
+            normal_range = f"< {max_val}"
+        elif max_val == 10000:
+            normal_range = f"> {min_val}"
+        else:
+            normal_range = f"{min_val} - {max_val}"
+        
+        # Format value and check if abnormal
+        if pd.isna(value):
+            value_str = "N/A"
+            is_abnormal = False
+        else:
+            value_str = f"{value:.1f}" if isinstance(value, (int, float)) else str(value)
+            
+            # Check if value is in normal range
+            try:
+                if min_val == 0 and max_val == 0:
+                    # Qualitative parameter
+                    in_range = value == 0
+                elif min_val == -1:
+                    in_range = value < max_val
+                elif max_val == 10000:
+                    in_range = value > min_val
+                else:
+                    in_range = min_val <= value <= max_val
+                
+                is_abnormal = not in_range
+            except (TypeError, ValueError):
+                is_abnormal = False
+        
+        row_index = len(table_data)  # Current row index (header is row 0)
+        table_data.append([param, value_str, unit, normal_range])
+        
+        if is_abnormal:
+            abnormal_rows.append(row_index)
+    
+    # Create table
+    table = Table(table_data, colWidths=[2.5*inch, 1*inch, 1*inch, 1.5*inch])
+    
+    # Style the table
+    table_style = TableStyle([
+        ('BACKGROUND', (0, 0), (-1, 0), colors.lightblue),
+        ('TEXTCOLOR', (0, 0), (-1, 0), colors.black),
+        ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
+        ('FONTNAME', (0, 0), (-1, 0), 'Helvetica-Bold'),
+        ('FONTSIZE', (0, 0), (-1, 0), 12),
+        ('BOTTOMPADDING', (0, 0), (-1, 0), 12),
+        ('BACKGROUND', (0, 1), (-1, -1), colors.beige),
+        ('GRID', (0, 0), (-1, -1), 1, colors.black),
+        ('ROWBACKGROUNDS', (0, 1), (-1, -1), [colors.white, colors.lightgrey]),
+    ])
+    
+    # Apply bold font to abnormal rows
+    for row_idx in abnormal_rows:
+        table_style.add('FONTNAME', (0, row_idx), (-1, row_idx), 'Helvetica-Bold')
+        table_style.add('TEXTCOLOR', (0, row_idx), (-1, row_idx), colors.darkred)
+    
+    table.setStyle(table_style)
+    elements.append(table)
+    
+    # # Add footer note
+    # elements.append(Spacer(1, 0.5 * inch))
+    # footer_style = ParagraphStyle(
+    #     'CustomFooter',
+    #     parent=styles['Normal'],
+    #     fontSize=9,
+    #     textColor=colors.gray,
+    #     alignment=1
+    # )
+    # elements.append(Paragraph("Generated by Health Parameter Tracker", footer_style))
+    
+    # Build PDF
+    doc.build(elements)
+    
+    return output_path

@@ -1,0 +1,9 @@
+pandas>=1.5
+numpy>=1.23
+streamlit>=1.30
+altair>=5.0
+xmltodict
+qrcode
+selenium
+webdriver-manager
+reportlab>=4.0.0

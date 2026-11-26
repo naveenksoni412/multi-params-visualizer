@@ -302,8 +302,8 @@
         },
         "Neutrophils, Absolute": {
             "unit": "10*3/uL",
-            "min": 1.6,
-            "max": 7.3,
+            "min": 1.4,
+            "max": 8.2,
             "description": "Absolute neutrophil count; vital in infection defense."
         },
         "Ovalocytes": {

@@ -185,7 +185,7 @@ def populate_params_json(op_csv, params_to_track, params_json_file, params_json_
 
 def process(input_xml, prepend_manual):
     extracted_json = convert_xml_to_json(input_xml)
-    existing_df = pd.read_csv(config.data_file)
+    existing_df = pd.read_csv(os.path.join(os.path.dirname(__file__)+'/'+config.data_file))
     last_recorded_date = existing_df.loc[len(existing_df) - 1, 'Date']
     op_csv = process_json_to_csv(extracted_json , last_recorded_date)
 

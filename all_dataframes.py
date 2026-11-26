@@ -45,7 +45,7 @@ def _save_meds_health_params(data):
         json.dump(data, f, indent=8)
 
 def get_labs_data_df():
-    df = pd.read_csv(config.data_file)
+    df = pd.read_csv(os.path.join(os.path.dirname(__file__)+'/'+config.data_file))
     df = df.pivot_table(index="Parameter", columns="Date", values="Value", aggfunc="mean")
     
     # Convert to datetime FIRST, sort chronologically, THEN ffill
@@ -61,7 +61,7 @@ def get_labs_data_df():
 
 
 def get_labs_normal_ranges():
-    with open(config.param_file, 'r') as f:
+    with open(os.path.join(os.path.dirname(__file__)+'/'+config.param_file), 'r') as f:
         normal_ranges = json.load(f)['parameters']
     return normal_ranges
 

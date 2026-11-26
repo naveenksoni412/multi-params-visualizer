@@ -40,13 +40,13 @@ Color-coded trends, system-level health scoring, automated MyChart data fetching
 ## Requirements
 
 - Python 3.9+
+```
+
+---
 - Google Chrome installed
 
 ```bash
 pip install pandas numpy streamlit xmltodict altair selenium webdriver-manager qrcode
-```
-
----
 
 ## Installation
 
